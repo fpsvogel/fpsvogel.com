@@ -2,7 +2,7 @@
 title: A catalog of coding challenges
 subtitle: and, are they even worth doing anyway?
 description: An exploration of the many kinds of coding challenges, from LeetCode to code golf, and suggestions of more valuable ways to improve yourself as a developer.
-updated: 2026-11-30
+updated: 2026-12-03
 ---
 
 - [Some types of coding challenges](#some-types-of-coding-challenges)
@@ -39,7 +39,11 @@ For LeetCode in particular, there are [many guides and problem sets](https://git
 
 ### Holiday competitions
 
-- [Advent of Code](https://adventofcode.com) and guides: [524 stars](https://www.reddit.com/r/adventofcode/comments/1y6khlt/524_stars_a_categorization_and_megaguide/), [In Review](https://github.com/maneatingape/aoc-in-review-archive/)
+- [Advent of Code](https://adventofcode.com) and guides:
+  - [524 stars](https://www.reddit.com/r/adventofcode/comments/1y6khlt/524_stars_a_categorization_and_megaguide/)
+  - [In Review](https://github.com/maneatingape/aoc-in-review-archive/)
+  - [mebeim's walkthroughs](https://github.com/mebeim/aoc) (partial; most of 2019–2023)
+  - [@xavdid does Advent of Code](https://advent-of-code.xavd.id/) (partial; most of 2024)
 - [Everybody Codes](https://everybody.codes)
 - [Advent of JS](https://www.adventofjs.com)
 - [Advent of SQL](https://adventofsql.com)
