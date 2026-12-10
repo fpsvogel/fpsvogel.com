@@ -54,7 +54,7 @@ The most commonly-suggested alternative to polymorphic associations is to add a 
 
 ### Referential integrity
 
-Now every reaction has a bona fide, [referentially-integral](https://en.wikipedia.org/wiki/Referential_integrity) association with a "reactionable", which in turn is associated with either a standup update or a comment.
+Now every reaction has a bona fide, [referentially-integral](https://en.wikipedia.org/wiki/Referential_integrity) association with a "reactionable," which in turn is associated with either a standup update or a comment.
 
 But doesn't that just kick the can down the road? How do we know that the new reactionable-to-standup-update (or -to-comment) association upholds referential integrity?
 

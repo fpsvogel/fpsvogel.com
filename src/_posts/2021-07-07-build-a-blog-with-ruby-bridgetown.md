@@ -59,7 +59,7 @@ I followed the steps in [Netlify's deployment tutorial](https://www.netlify.com/
 
 Back to building your site 👷
 
-All that's left now is to create the various pages of your site (home, posts, "about", etc.), and eventually to start writing posts. Along the way you'll make dozens of tweaks to styling.
+All that's left now is to create the various pages of your site (home, posts, about, etc.), and eventually to start writing posts. Along the way you'll make dozens of tweaks to styling.
 
 All of that remaining work is generally unremarkable, or at least it varies so much from my site to yours that I'll just leave you to it.
 

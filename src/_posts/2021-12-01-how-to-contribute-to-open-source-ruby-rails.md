@@ -48,7 +48,7 @@ Poke around and get a feel for what the app does and how it works. Here are some
 
 You can follow roughly these steps:
 
-1. Find an issue that is well-described and seems simple to fix. Often (but not always) these are tagged as "Good First Issue".
+1. Find an issue that is well-described and seems simple to fix. Often (but not always) these are tagged as "Good First Issue."
 2. At this point, some projects prefer that you claim the issue or leave a comment. Be sure to follow the project's contributing guidelines. Once you have the OK from the project maintainers, or if the contributing guidelines don't specify any preliminary steps, then it's time to work on the issue.
 3. Reproduce the issue on your local machine.
 4. Write an automated test that fails because of the issue. (Not all projects require this, but it's a good rule of thumb.)

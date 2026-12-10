@@ -44,7 +44,7 @@ Also, we heavily use Lit web components from our in-house design system in a way
 
 The previous paragraph begs the question, *Why not just build your features in Lit?*
 
-It's because I, along with the rest of my team, enjoy keeping Rails view templates server-side. Let's say I want to add real-time behavior to a view: if I have to move an ERB template into a Lit component and translate it into JS, it feels like I've left the realm of "JS sprinkles" and now it's more like "JS chunks".
+It's because I, along with the rest of my team, enjoy keeping Rails view templates server-side. Let's say I want to add real-time behavior to a view: if I have to move an ERB template into a Lit component and translate it into JS, it feels like I've left the realm of "JS sprinkles" and now it's more like "JS chunks."
 
 If that feels like a meaningless distinction to you, and if you find Lit components to be perfectly usable in day-to-day feature work, then **go ahead and use Lit instead of Stimulus or Alpine!** I honestly wish I didn't feel as much friction as I do when making Lit components, because Lit is probably the more durable option since it's closer to web standards than Alpine.
 
@@ -52,7 +52,7 @@ Who knows, maybe in a few months I'll write a post titled *"Web components as an
 
 <!-- For the future "Web components as an Alpine.js alternative" post, review replies that I got on The Spicy Web about my feelings about web components: https://discord.com/channels/811491992285741077/811492754218942494/1301189020402843701 -->
 
-All that to say, my thoughts below are subject to change when web components become easier for this use case focused on non-Node SSR, or "keep your templates and sprinkle in dynamic behavior".
+All that to say, my thoughts below are subject to change when web components become easier for this use case focused on non-Node SSR, or "keep your templates and sprinkle in dynamic behavior."
 
 ## Stimulus is incomplete on its own
 

@@ -44,7 +44,7 @@ On a whim, I took Ancient Greek for my language electives. I loved Greek. I coul
 
 It was decided: I would teach myself Latin and find some Latin-speaking enclave where I'd spend the rest of my days.
 
-You think I'm joking, but I did, in fact, find a Latin-speaking enclave, a sort of Latin immersion program, the [*Institutum Studiis Latinis Provehendis*](https://mcl.as.uky.edu/ma-cla-latin-institute) at the University of Kentucky, of all places. For three magical years I took courses in Latin, hung out in the TA office chatting in Latin, and even lived in the *domus Latina*, "Latin house", with a few classmates, where we spoke only Latin except on the (obviously rare) occasion that we had guests. I probably would've stayed forever, except that grad school unfortunately isn't a permanent occupation.
+You think I'm joking, but I did, in fact, find a Latin-speaking enclave, a sort of Latin immersion program, the [*Institutum Studiis Latinis Provehendis*](https://mcl.as.uky.edu/ma-cla-latin-institute) at the University of Kentucky, of all places. For three magical years I took courses in Latin, hung out in the TA office chatting in Latin, and even lived in the *domus Latina*, "Latin house," with a few classmates, where we spoke only Latin except on the (obviously rare) occasion that we had guests. I probably would've stayed forever, except that grad school unfortunately isn't a permanent occupation.
 
 Then, after a few years of teaching, I came to the realization that herding teenagers in a classroom was giving me little enjoyment and far too little pay. Plus, the "classical education" movement, to which Latin owes its renewed popularity among U.S. schools, turned out not to be my cup of tea. That's when I quit teaching and got into tech.
 
@@ -68,7 +68,7 @@ If no proper term comes to mind, then [circumlocution](https://en.wikipedia.org/
 
 *Quidquid Latine dictum sit, altum videtur*. "Whatever is said in Latin seems profound."
 
-According to [the Wiktionary entry for this phrase](https://en.wiktionary.org/wiki/quidquid_Latine_dictum_sit_altum_videtur), it is "used to mockingly describe people who seem to use Latin phrases and quotations only to make themselves sound more important or 'educated'."
+According to [the Wiktionary entry for this phrase](https://en.wiktionary.org/wiki/quidquid_Latine_dictum_sit_altum_videtur), it is "used to mockingly describe people who seem to use Latin phrases and quotations only to make themselves sound more important or 'educated.'"
 
 However, among Latin speakers this dictum is equally true in an unironic way: talking about the weather and other trivialities becomes highly enjoyable.
 

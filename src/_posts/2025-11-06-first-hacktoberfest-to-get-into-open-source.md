@@ -17,7 +17,7 @@ But this year, I took a completely different approach: I used the month to **for
 
 ## How to start a habit with Hacktoberfest
 
-1. I looked through [participating Ruby-based projects](https://github.com/topics/hacktoberfest?l=ruby) that have lots of issues labeled "good first issue", until I found one that I care about and use every day: [Lobsters](https://lobste.rs).
+1. I looked through [participating Ruby-based projects](https://github.com/topics/hacktoberfest?l=ruby) that have lots of issues labeled "good first issue," until I found one that I care about and use every day: [Lobsters](https://lobste.rs).
 
 2. Rather than a hit-and-run of contributing 6 PRs and then vanishing forever, I used the month to onboard myself as a potential long-term contributor. After all, I've been looking to learn from open-source projects, and what better way than by contributing to a project over the long term? Then I can gain more familiarity and see the project grow over time.
 

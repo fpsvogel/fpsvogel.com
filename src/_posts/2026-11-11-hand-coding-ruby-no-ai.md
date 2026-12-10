@@ -91,7 +91,7 @@ Notes:
 
 - You can see an item's full structure in [this hash in the config file](https://codeberg.org/fpsvogel/reading/src/tag/v1.4.0/lib/reading/config.rb#L143-L200), except that actual items are made up of Data objects to allow dot access such as `item.experiences` rather than the cumbersome and error-prone `item[:experiences]`.
 - An item's "experiences" describe the different times I've read it, listened to it, watched it, etc.
-- An experience contains one or more "spans", each of which has an amount and progress. Example: as I listen through a podcast (an experience), I'm listening to an episode (a span), which is two hours long (amount) and I decide to quit after one hour (progress).
+- An experience contains one or more "spans," each of which has an amount and progress. Example: as I listen through a podcast (an experience), I'm listening to an episode (a span), which is two hours long (amount) and I decide to quit after one hour (progress).
 - An item's "variants" represent different editions or different media. Each has its own length, or (in the case of some podcasts) no defined length at all, in which case it doesn't make sense to calculate progress, so those aren't counted.
 - I use `to_i` to make sure amounts/lengths are changed into a page count, if they are a time value (for audiobooks and podcasts).
 

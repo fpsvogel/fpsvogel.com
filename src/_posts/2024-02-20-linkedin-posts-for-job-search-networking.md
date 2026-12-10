@@ -389,7 +389,7 @@ How did I get into working across team boundaries? Here are a few ways:
 
 - When my day-to-day work brought me in contact with code in a different part of our app that needed some TLC, and it was simple enough that it didn't need to be passed off to the team that owned the code, **I went ahead and made the change**, tagging the appropriate engineers to review the PR. A common example was removing dead code that wasn't used anymore.
 - Sometimes a project in my team required coordination with another team, such as collaborating with the infra team to move some of our background jobs to dedicated infrastructure.
-- Once, the entire engineering team held put projects on hold for a month-long "Bug Blitz", focusing everyone's efforts on reducing tech debt across the codebase. This is where I first started diving into code outside of my team's domain.
+- Once, the entire engineering team held put projects on hold for a month-long "Bug Blitz," focusing everyone's efforts on reducing tech debt across the codebase. This is where I first started diving into code outside of my team's domain.
 
 Breaking out of my team's silo gave me a broader knowledge of the codebase, and **this was valuable in more than an abstract sense**: as my team built more complex dashboards that brought together data from different domains of the app, I was ready thanks to the cross-domain work I'd already done.
 
@@ -633,7 +633,7 @@ That's not the kind of recruiter I'm talking about.
 
 I'm talking about recruiters like Brian Mariani at [Mirror Placement](https://www.mirrorplacement.com).
 
-Recently, I googled "Ruby on Rails recruiter", and Mirror Placement was the top result. I filled out their contact form, and **within minutes** I'd scheduled a conversation with Brian for the following day.
+Recently, I googled "Ruby on Rails recruiter," and Mirror Placement was the top result. I filled out their contact form, and **within minutes** I'd scheduled a conversation with Brian for the following day.
 
 When I met with Brian, he sent me a job opportunity right off the bat. I interviewed with that company the following week.
 

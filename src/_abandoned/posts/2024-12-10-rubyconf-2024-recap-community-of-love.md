@@ -57,7 +57,7 @@ However.
 
 For me these days, there's yet another alternative. I have a toddler, a spouse with baby #2 on the way, and other family around me. When I hear "Love each other," *they* are the ones I think of. There's not much "extra" I can do in my professional life, before it starts eating away at time with family—or sleep, which is already hit or miss. Because right now, my family needs almost all of my time outside of work.
 
-But still… without piling on a bunch of "extra", could I still be more intentional about helping others as a developer?
+But still… without piling on a bunch of "extra," could I still be more intentional about helping others as a developer?
 
 Lately I've been ruthlessly simplifying my days by cutting out everything that isn't *absolutely* important to me. I even have a list (written down!) of *"things to do later in life when I have time"*.
 
@@ -79,7 +79,7 @@ That entire chapter is great *(and the book is [free to download as a PDF](https
 
 But here I'll quote the part about how Matz's church (LDS, a.k.a Mormon) influences his leadership in the Ruby community:
 
-> Technology and religion are not topics that usually go together, and I was surprised to hear a major computer scientist talk about his beliefs in a Supreme Being. Matz was frank and honest. It was clear to me, at that moment, that religion might be one of the reasons why Rubyists describe Matz as "nice". I wondered how much of his religious background influenced his view of the community.
+> Technology and religion are not topics that usually go together, and I was surprised to hear a major computer scientist talk about his beliefs in a Supreme Being. Matz was frank and honest. It was clear to me, at that moment, that religion might be one of the reasons why Rubyists describe Matz as "nice." I wondered how much of his religious background influenced his view of the community.
 >
 > "My religion has its own community," he told me. "We have congregations and church members, all with very different backgrounds. Like the Ruby community, we sometimes see conflicts and misunderstandings. Both have complex relationships, even though people try to be good. That's a similarity between them, and I've learned a lot from the religious community on how to handle that."
 >

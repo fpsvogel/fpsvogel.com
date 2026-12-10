@@ -49,13 +49,13 @@ In a memorable chat over lunch, a new friend encouraged me not to think of open-
 
 Speaking of open source: during Hack Day, in which open-source maintainers sat at tables representing their projects, it didn't feel weird for me to walk from table to table and chat rather than tackling PRs.
 
-In fact, low-key conversations with new friends were the highlight of the conference for me. I took full advantage of the "hallway track", i.e. taking a break from sessions in order to mill around and chat with other loafers.
+In fact, low-key conversations with new friends were the highlight of the conference for me. I took full advantage of the "hallway track," i.e. taking a break from sessions in order to mill around and chat with other loafers.
 
 ## I also gave a lightning talk
 
-As part of my scholarship, I was paired up with the amazing [Michelle Yuen](https://www.linkedin.com/in/michelle-yuen-dev) as my guide to help me make the most of RailsConf. Michelle was once a scholar herself, and [her post-conference interview from back then](https://rubycentral.org/news/meet-railsconf-2023-scholar-michelle-yuen/) is a great read if you want another perspective on being a Ruby Central Scholar. Besides invaluable tips on "how to conference", Michelle also gave me feedback on my scholar project.
+As part of my scholarship, I was paired up with the amazing [Michelle Yuen](https://www.linkedin.com/in/michelle-yuen-dev) as my guide to help me make the most of RailsConf. Michelle was once a scholar herself, and [her post-conference interview from back then](https://rubycentral.org/news/meet-railsconf-2023-scholar-michelle-yuen/) is a great read if you want another perspective on being a Ruby Central Scholar. Besides invaluable tips on "how to conference," Michelle also gave me feedback on my scholar project.
 
-I chose to give a lightning talk, "How to Be an Exercism Mentor and Contributor", drawing from my experience in the one open-source project that I've contributed to over the past six months or so. [You can see my presentation slides here.](https://speakerdeck.com/fpsvogel/how-to-be-an-exercism-mentor-and-contributor) Lightning talks weren't recorded at the conference, but fortunately my practice run at work was recorded:
+I chose to give a lightning talk, "How to Be an Exercism Mentor and Contributor," drawing from my experience in the one open-source project that I've contributed to over the past six months or so. [You can see my presentation slides here.](https://speakerdeck.com/fpsvogel/how-to-be-an-exercism-mentor-and-contributor) Lightning talks weren't recorded at the conference, but fortunately my practice run at work was recorded:
 
 <video controls>
   <source src="/images/exercism-lightning-talk.mp4" type="video/mp4">

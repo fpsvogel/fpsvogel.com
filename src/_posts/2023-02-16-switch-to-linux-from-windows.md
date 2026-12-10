@@ -32,7 +32,7 @@ As I installed it on my Alienware m15 R4, I had to do only a few things out of t
 
 - The Mint installer complained about Intel RST. To disable it, I opened up BIOS settings and switched from RAID to AHCI. I still wanted to use both my physical drives as one logical unit (i.e. RAID0), so I installed Mint using LVM, following [this guide](https://opensource.com/article/21/8/install-linux-mint-lvm).
 - After installation, I decided to go into BIOS settings and disable Secure Boot, because it's a pain to have to enter a password when I install certain drivers. And for the average Linux desktop user, Secure Boot is more trouble than it's worth (sources: [1](https://askubuntu.com/a/843678), [2](https://askubuntu.com/a/889717)).
-- To prevent screen tearing on my external monitor, I had to open up NVIDIA settings via the tray icon and switch to "Performance Mode".
+- To prevent screen tearing on my external monitor, I had to open up NVIDIA settings via the tray icon and switch to "Performance Mode."
 - Bash was having issues wrapping lines, so I [installed Zsh](https://github.com/ohmyzsh/ohmyzsh/wiki/Installing-ZSH) and that fixed the problem.
 - I fixed a few other annoyances with [my dotfiles and startup scripts](https://github.com/fpsvogel/dotfiles-linux/blob/1bd0d357507a4fa5153862a041d421f13d79d488/my_profile). ([Here are all the rest of my Linux scripts.](https://github.com/fpsvogel/dotfiles-linux))
 

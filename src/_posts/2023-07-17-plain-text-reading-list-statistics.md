@@ -97,7 +97,7 @@ It's true that some other projects overlap with my efforts:
 
 - Jamie Todd Rubin [has written](https://jamierubin.net/2014/12/07/joys-of-a-text-based-reading-list/) about [his plain-text reading list](https://jamierubin.net/2015/06/27/maintaining-my-reading-list-as-a-github-repo-using-atom-1-0/) and [automation around it](https://jamierubin.net/2014/01/18/automating-my-reading-list-a-case-study-in-the-versatility-of-text-files/). (And [here's the GitHub repo](https://github.com/jamietr1/reading-list).)
 - The [bamos/reading-list](https://github.com/bamos/reading-list) GitHub repo is another plain-text reading list (this one in YAML format) that automatically gets published to a website.
-- [Jelu](https://github.com/bayang/jelu) is a "self-hosted 'personal Goodreads'", to quote its README. It's not in plain text, of course, but it does let you own your reading data, which is equally rare.
+- [Jelu](https://github.com/bayang/jelu) is a "self-hosted 'personal Goodreads,'" to quote its README. It's not in plain text, of course, but it does let you own your reading data, which is equally rare.
 
 But even if I'd known of these projects three years ago, I still would've gone ahead with this project because I track and annotate my reading in ways that would be more complicated if I were to use these other approaches.
 
