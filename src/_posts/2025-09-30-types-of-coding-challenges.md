@@ -19,7 +19,6 @@ updated: 2026-12-23
   - [Programming games](#programming-games)
 - [Other activities that are not exactly coding challenges](#other-activities-that-are-not-exactly-coding-challenges)
 - [Are coding challenges worthwhile?](#are-coding-challenges-worthwhile)
-- [If not coding challenges, then what?](#if-not-coding-challenges-then-what)
 
 To many developers, "coding challenge" evokes technical interview trauma.
 
@@ -165,27 +164,8 @@ In the lists above, I've intentionally omitted a few categories:
 
 ## Are coding challenges worthwhile?
 
-*Not necessarily.*
+**UPDATE, a year later:** Previously this section was some drivel about coding challenges not being as worthwhile as posting on social media and being involved in open source. That may be true purely from the standpoint of career advancement, but… look around. Social media, open source, and the career itself have been overrun by AI mania.
 
-I have a strange fascination with coding challenges. I've spent significant time in several of the categories above, and I even created [a CLI tool for doing Advent of Code in Ruby](https://github.com/fpsvogel/advent_of_ruby).
+I'm not saying you shouldn't find programming communities that you can be meaningfully involved in; that's more important than ever. But for me it's been equally important to practice programming **as a craft** when that's becoming harder to do at work.
 
-My conclusion is that coding challenges are a great way to have fun while writing code, and they make sense as a supplement to more structured forms of learning. (Or in the case of LeetCode et al., they're necessary for FAANG interview prep.)
-
-But coding challenges aren't the best choice if one or more of the following is true for you:
-
-- **Time constraints.** You have precious few hours in the week to improve yourself as a developer.
-- **Marketability concerns.** You're feeling nervous that the developer job market is extremely competitive and job security is only imagined. You want to feel like you're doing something about it.
-- **Leveling up in other ways.** You want to improve in skills that wouldn't be exercised by coding challenges. For example, I want to learn more about the internals of front-end SPA frameworks by building my own from scratch.
-
-## If not coding challenges, then what?
-
-**Publicly sharing** your work as a developer is one approach to the above-listed problems, and it can be just as enjoyable as coding challenges. For example:
-
-- Write blog posts (like this one!) and share them on social media.
-- Share shorter content too: TILs, or your favorite gems/hacks/resources.
-- Contribute to open-source projects that you use.
-- And do anything else that shows off your abilities while making a genuine contribution.
-
-This way you can learn *and* network *and* do it in bite-sized chunks. Who knew networking doesn't have to mean stalking strangers on LinkedIn?
-
-More on this other in a future post, but here I mainly wanted to share my list of coding challenges for those of you who do have a spot for them in your routine.
+Coding challenges are one way that I've been doing that. Sure, they're nothing like building and maintaining real-world systems, but on the other hand, taking a break from real-world systems may be good for your mental health! And if you can do that while exercising your problem-solving skills and learning more about algorithms and data structures, I'd say it's a pretty worthwhile endeavor.
