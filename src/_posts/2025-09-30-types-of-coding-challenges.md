@@ -2,7 +2,7 @@
 title: A catalog of coding challenges
 subtitle: and, are they even worth doing anyway?
 description: An exploration of the many kinds of coding challenges, from LeetCode to code golf, and suggestions of more valuable ways to improve yourself as a developer.
-updated: 2026-12-03
+updated: 2026-12-23
 ---
 
 - [Some types of coding challenges](#some-types-of-coding-challenges)
@@ -71,6 +71,19 @@ For example:
   - [Type Challenges](https://tsch.js.org/)
   - [TypeHero](https://typehero.dev/)
   - Type \| Treat ([2020](https://dev.to/typescript/type-treat-challenge-1-829), [2021](https://devblogs.microsoft.com/typescript/type-treat-2021-day-1/))
+- C:
+  - [Ceilings](https://codeberg.org/pinjontall94/ceilings)
+  - [C-lings](https://github.com/a-hariti/clings)
+  - [CS50 problem sets (1-5)](https://cs50.harvard.edu/x/2024/psets/) and solutions: [1](https://github.com/BogdanOtava/CS50x), [2](https://github.com/kylekce/CS50x-2023), [3](https://github.com/VerisimilitudeX/CS50), [4](https://github.com/gionet/CS50-2023), [5](https://github.com/yasingunay/CS50x), [6](https://github.com/csfive/CS50x), [7](https://github.com/evieran/CS50-Solutions), [8](https://github.com/Aadv1k/cs50/tree/master/Introduction_To_Computer_Science), [9](https://github.com/uxdruh/cs50x-2024), [10](https://github.com/vncsmnl/CS50X)
+  - [Project: text editor](https://viewsourcecode.org/snaptoken/kilo)
+  - [Project: text adventure](https://helderman.github.io/htpataic/htpataic01.html), see also [Knuth's C port of Colossal Cave Adventure](http://www.literateprogramming.com/adventure.pdf)
+  - [Project: SQLite clone](https://cstack.github.io/db_tutorial/)
+- Rust:
+  - [Rustlings](https://rustlings.rust-lang.org)
+  - [Rust Exercises](https://rust-exercises.com)
+  - [Rust By Practice](https://practice-rust.beatai.org)
+  - [Project: Text editor](https://philippflenker.com/hecto)
+  - [Project: OS](https://os.phil-opp.com)
 
 ### Engineering-oriented challenges
 
