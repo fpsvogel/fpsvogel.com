@@ -99,7 +99,7 @@ Fast forward a few months. I still don't like service objects, and I still like 
 
 After all, if so many people **feel the need** for service objects, and if OOP is evidently **so hard to get right**, aren't these signs that **something** is missing? ***Maybe*** that missing something is just better OOP, but in that case good OOP is hard to come by and we at least need a more accessible way to do it.
 
-So I've set out to explore the problem of organizing business logic from more angles than before, using the resources listed below. Some of these resources are taken from [my "Learn Ruby" road map](https://github.com/fpsvogel/learn-ruby), in particular the sections ["Rails architecture"](https://github.com/fpsvogel/learn-ruby#advanced-rails) and ["Rails codebases to study"](https://github.com/fpsvogel/learn-ruby#rails-codebases-to-study)
+So I've set out to explore the problem of organizing business logic from more angles than before, using the resources listed below. Some of these resources are taken from [my "Learn Ruby" road map](https://codeberg.org/fpsvogel/learn-ruby), in particular the sections ["Rails architecture"](https://codeberg.org/fpsvogel/learn-ruby#advanced-rails) and ["Rails codebases to study"](https://codeberg.org/fpsvogel/learn-ruby#rails-codebases-to-study)
 
 ### Books and gems
 
@@ -127,7 +127,7 @@ Here are some resources that I hope will shed light on the question of organizin
 
 ### Open-source Rails codebases
 
-Another way to learn good Rails architecture is by inductive study of real-world code. I do that at work, of course, but I could learn more by studying open-source apps. I've listed a bunch in ["Rails codebases to study"](https://github.com/fpsvogel/learn-ruby#rails-codebases-to-study), part of my "Learn Ruby" list of resources.
+Another way to learn good Rails architecture is by inductive study of real-world code. I do that at work, of course, but I could learn more by studying open-source apps. I've listed a bunch in ["Rails codebases to study"](https://codeberg.org/fpsvogel/learn-ruby#rails-codebases-to-study), part of my "Learn Ruby" list of resources.
 
 ## Conclusion: to be continued…
 

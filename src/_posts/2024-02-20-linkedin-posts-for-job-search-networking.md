@@ -112,7 +112,7 @@ Another example: **I document my learning** in a way that's meant to be helpful 
 
 For a few years now, I've been maintaining a road map of resources to learn Ruby and related web development skills.
 
-[github.com/fpsvogel/learn-ruby](https://github.com/fpsvogel/learn-ruby)
+[codeberg.org/fpsvogel/learn-ruby](https://codeberg.org/fpsvogel/learn-ruby)
 
 I still use the list as a guide while I deepen my own skills, but at the same time I try to make the top sections as helpful to beginners as I can.
 
@@ -132,7 +132,7 @@ Not really.
 
 Not only do I enjoy pushing myself to learn, but I'm also good at **learning systematically**.
 
-In fact, I ended up building my own curriculum of sorts. That's [the "Learn Ruby" list](https://github.com/fpsvogel/learn-ruby) that I shared last week.
+In fact, I ended up building my own curriculum of sorts. That's [the "Learn Ruby" list](https://codeberg.org/fpsvogel/learn-ruby) that I shared last week.
 
 You may have noticed that the list is made up mostly of unchecked (not yet done) items. That's because I'm always adding to the list.
 
@@ -286,7 +286,7 @@ If you'll allow me to mix metaphors: by **using ready-made building blocks** whe
 
 ### 11. I invest in fundamental skills
 
-I've mentioned [my "Learn Ruby" list](https://github.com/fpsvogel/learn-ruby) before.
+I've mentioned [my "Learn Ruby" list](https://codeberg.org/fpsvogel/learn-ruby) before.
 
 Confession: about half of it is actually not Ruby.
 
@@ -304,7 +304,7 @@ I could tell myself *"I probably won't need to know much about accessibility"* a
 
 ### 12. I'm always expanding my horizons
 
-Last time I pointed out how much [my "Learn Ruby" list](https://github.com/fpsvogel/learn-ruby) covers besides Ruby.
+Last time I pointed out how much [my "Learn Ruby" list](https://codeberg.org/fpsvogel/learn-ruby) covers besides Ruby.
 
 Some of you may be wondering, *"Why not name it 'Learn Web Development with Ruby'?"*
 

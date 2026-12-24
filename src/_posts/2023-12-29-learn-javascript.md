@@ -43,7 +43,7 @@ So many reasons to learn JS!
 
 ## How?
 
-I'm using the resources listed in [the "JS" section of my (ironically) "Learn Ruby" list](https://github.com/fpsvogel/learn-ruby#js). Almost all the resources are free. Besides a comprehensive look at JS syntax, I made sure to include a few other areas:
+I'm using the resources listed in [the "JS" section of my (ironically) "Learn Ruby" list](https://codeberg.org/fpsvogel/learn-ruby#js). Almost all the resources are free. Besides a comprehensive look at JS syntax, I made sure to include a few other areas:
 
 - **Guided practice** and projects, to turn *knowledge* into *skills*.
 - **Web APIs**, especially the DOM, forms, and web components.

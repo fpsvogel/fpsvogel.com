@@ -11,7 +11,7 @@ updated: 2025-11-13
 - [Find and fix an issue](#find-and-fix-an-issue)
 - [Conclusion](#conclusion)
 
-Here's how I recently got started contributing to open-source Ruby projects. I'm pretty new to Ruby, so if I can do it then you can too! (For more tips for beginning Rubyists, see [my study plan](https://github.com/fpsvogel/learn-ruby).)
+Here's how I recently got started contributing to open-source Ruby projects. I'm pretty new to Ruby, so if I can do it then you can too! (For more tips for beginning Rubyists, see [my study plan](https://codeberg.org/fpsvogel/learn-ruby).)
 
 *UPDATE: If you don't mind watching a video, I recommend the RubyConf talk [Your First Open-Source Contribution](https://www.youtube.com/watch?v=ctBBrdHVbo0) by Rachael Wright Munn.*
 
@@ -22,7 +22,7 @@ I recommend contributing to **something that you use often**. For me that's [Bri
 If you can't think of any Ruby projects that you use (or, the ones that you use seem inaccessible to a first-time contributor), here are some other options:
 
 - [Ruby for Good](https://rubyforgood.org/) makes software for nonprofit organizations. Some of their projects have a Slack community, which could come in handy as you learn your way around a project.
-- [A list of open-source Rails codebases](https://github.com/fpsvogel/learn-ruby#rails-codebases-to-study) that I've compiled.
+- [A list of open-source Rails codebases](https://codeberg.org/fpsvogel/learn-ruby#rails-codebases-to-study) that I've compiled.
 
 As you consider which project to contribute to, keep these questions in mind:
 

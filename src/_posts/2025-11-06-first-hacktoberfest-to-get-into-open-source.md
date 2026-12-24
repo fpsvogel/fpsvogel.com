@@ -48,7 +48,7 @@ To answer that, I'll mention some other ways I could have been spending time imp
 
 - **Coding challenges**, which [I recently wrote about](/posts/2025/types-of-coding-challenges).
 - **Learning a new language and/or framework**, either mind-expanding ([Roc](https://www.roc-lang.org/)) or job-opportunity-expanding (Python/Java/C#).
-- **Computer science and low-level programming**, which [I've made a list about](https://github.com/fpsvogel/learn-cs).
+- **Computer science and low-level programming**, which [I've made a list about](https://codeberg.org/fpsvogel/learn-cs).
 - **Building a text-based world simulator**, providing fun opportunities for complex system design that I've [only begun](http://localhost:4000/posts/2023/ruby-text-based-game-real-time-input) to explore.
 
 I'd like to do all of the above sometime or another. But for now, the difficult job market is nudging me to make my work more visible in ways that could make a job search easier. (Two years ago I was laid off unprepared, and having been scarred forever by the ensuing job search, I will now not let my guard down until… I don't know, someone gives me a medal for job-search-preparedness or something. Should I talk to my therapist about that? Definitely.)

@@ -38,7 +38,7 @@ It made me think about how I could help others more in my professional sphere:
 
 - **Help out a coworker who's struggling** even when it happens not to be very "visible" work 🫥
 - **Talk with a stranger who is desperate to find a job**—there are a lot of them, these days 😫
-- **Mentor others.** I volunteer a little bit on [Exercism](https://exercism.org/), and I maintain my ["Learn Ruby"](https://github.com/fpsvogel/learn-ruby) list of resources, but maybe I could do more. I've just applied to [First Ruby Friend](https://firstrubyfriend.org/) as a mentor, so we'll see.
+- **Mentor others.** I volunteer a little bit on [Exercism](https://exercism.org/), and I maintain my ["Learn Ruby"](https://codeberg.org/fpsvogel/learn-ruby) list of resources, but maybe I could do more. I've just applied to [First Ruby Friend](https://firstrubyfriend.org/) as a mentor, so we'll see.
 - **Contribute to an open-source project that you believe in.** Or just something that you use often and feel like you should give back to. For me that's [Lobsters](https://lobste.rs/), which gives me a lot of joy and happens to have [a lot of open "good first issues"](https://github.com/lobsters/lobsters/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 Who are the people in *your* life that you could pay more attention to, even when there seems to be no tangible reward?

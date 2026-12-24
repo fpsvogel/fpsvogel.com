@@ -9,7 +9,7 @@ description: Side projects are not the only way to improve as a developer. Books
 - [About the Web](#about-the-web)
 - [What next?](#what-next)
 
-tl;dr I've been spending time on [foundational skills](https://github.com/fpsvogel/learn-ruby#foundations), like practicing SQL and building an HTTP server from scratch, and next I'll go back to [learning computer science](https://github.com/fpsvogel/learn-cs).
+tl;dr I've been spending time on [foundational skills](https://codeberg.org/fpsvogel/learn-ruby#foundations), like practicing SQL and building an HTTP server from scratch, and next I'll go back to [learning computer science](https://codeberg.org/fpsvogel/learn-cs).
 
 ## A break from building stuff
 
@@ -23,7 +23,7 @@ That's what I've done over the past two or three years. I spent most of my outsi
 
 (That last one is debatable in its practicality 😅)
 
-What to work on next? I'm not sure. I'm **stumped**. Even to the point that I wondered what it would be like to learn one of the "boring" languages. I listed out learning resources [for C#](https://github.com/fpsvogel/learn-csharp) and [for Java](https://github.com/fpsvogel/learn-java). I'm not sure I'll go ahead with either of those.
+What to work on next? I'm not sure. I'm **stumped**. Even to the point that I wondered what it would be like to learn one of the "boring" languages. I listed out learning resources [for C#](https://codeberg.org/fpsvogel/learn-csharp) and [for Java](https://github.com/fpsvogel/learn-java). I'm not sure I'll go ahead with either of those.
 
 <small><em>Disclaimer to prevent angry emails from C# and Java developers: there are some very intriguing things about both languages, like concurrency. The other day I went down a rabbit hole comparing C#'s stackless coroutines (async/await) to Java's stackful coroutines (Virtual Threads). C# [might even evolve](https://www.reddit.com/r/csharp/comments/1krsr78/async2_runtimeasync_and_implicit_asyncawait/) to the point of its stackless coroutines not needing async/await written out 😲 And of course, either is great for high performance while being memory-safe and garbage-collected, without having to write Go. \*Ducks away from Go aficionados.\*</em></small>
 
@@ -90,8 +90,8 @@ Anyway, these are the Web-related resources I'm using:
 
 ## What next?
 
-Once I get through all of the above resources, I will finally have finished the "Foundations" section of [my Learn Ruby list](https://github.com/fpsvogel/learn-ruby). From there I could start focusing on a different section.
+Once I get through all of the above resources, I will finally have finished the "Foundations" section of [my Learn Ruby list](https://codeberg.org/fpsvogel/learn-ruby). From there I could start focusing on a different section.
 
-More likely, I'll spend some time on [my Learn Computer Science list](https://github.com/fpsvogel/learn-cs). It's been a while since I last chipped away at it.
+More likely, I'll spend some time on [my Learn Computer Science list](https://codeberg.org/fpsvogel/learn-cs). It's been a while since I last chipped away at it.
 
 And I'm excited to give [Roc](https://www.roc-lang.org/) another try in a few months. As for C# and Java… I'll save them for when I need a career pivot.
