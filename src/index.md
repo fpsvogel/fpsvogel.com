@@ -29,8 +29,8 @@ I'm Felipe Vogel, full-stack developer, Rubyist, compulsive learner.
   ["Books that I've enjoyed", "/reading"],
   ["MacOS/Linux/Windows apps and customizations that I use", "/posts/2025/favorite-apps-on-macos-linux-windows-ios-android"],
   ["Learn Computer Science and Low-Level Programming", "https://codeberg.org/fpsvogel/learn-cs"],
-  ["Learn Latin and Greek", "https://github.com/fpsvogel/learn-latin-and-greek"],
-  ["Solo TTRPGs", "https://github.com/fpsvogel/solo-ttrpgs", "Table-Top Role-Playing Games"],
+  ["Learn Latin and Greek", "https://codeberg.org/fpsvogel/learn-latin-and-greek"],
+  ["Solo TTRPGs", "https://codeberg.org/fpsvogel/solo-ttrpgs", "Table-Top Role-Playing Games"],
 ] %>
 
 <ul class="posts-ul">

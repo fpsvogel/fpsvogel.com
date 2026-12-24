@@ -17,7 +17,7 @@ tl;dr I've been spending time on [foundational skills](https://codeberg.org/fpsv
 
 That's what I've done over the past two or three years. I spent most of my outside-of-work-programming time (much reduced now that I have children) on "practical" projects such as:
 
-- [A CLI framework for doing Advent of Code in Ruby](https://github.com/fpsvogel/advent_of_ruby)
+- [A CLI framework for doing Advent of Code in Ruby](https://codeberg.org/fpsvogel/advent_of_ruby)
 - [A Ruby gem for parsing a reading log](https://codeberg.org/fpsvogel/reading)
 - [Learning some Haskell](https://fpsvogel.com/posts/2023/rubyist-learns-haskell-1-getting-started)
 
@@ -37,7 +37,7 @@ Why look to another language? There's a ton of fun stuff I could do in Ruby:
 - 🕹️ Make a graphical game with [DragonRuby](https://dragonruby.itch.io/dragonruby-gtk).
 - 📃 Continue making [a text-based game](https://fpsvogel.com/posts/2023/ruby-text-based-game-real-time-input) that I started a while back.
 - 🎵 Make music with [Sonic Pi](https://sonic-pi.net/).
-- 🎄 Do Advent of Code from previous years. I made [a gem](https://github.com/fpsvogel/advent_of_ruby) for that, after all.
+- 🎄 Do Advent of Code from previous years. I made [a gem](https://codeberg.org/fpsvogel/advent_of_ruby) for that, after all.
 
 But, I don't know… right now I'm craving more structure and a sense of progression.
 

@@ -28,7 +28,7 @@ tl;dr: because it has the unusual combination of being:
 
 - no one's native language, so everyone is a learner.
 - a historical language, with texts ranging from two thousand years old to [contemporary](https://en.wikipedia.org/wiki/Contemporary_Latin#Original_production).
-- fairly accessible due to [the amount of learning materials available](https://github.com/fpsvogel/learn-latin-and-greek#latin), many in the public domain.
+- fairly accessible due to [the amount of learning materials available](https://codeberg.org/fpsvogel/learn-latin-and-greek#latin), many in the public domain.
 - popular enough that you can join Latin enthusiast communities online or in person, possibly even in your city.
 - a spoken language, among said enthusiast communities.
 
@@ -84,7 +84,7 @@ So not only does speaking Latin improve my reading ability, but it actually *mot
 
 ## How can you learn Latin?
 
-It's very possible to teach yourself Latin. If you want to *speak* Latin, you should find a group. And even if speaking is not your ultimate goal, it's still useful as a way to become more fluent, and hence improve your reading. [Here's a list of communities and other learning resources](https://github.com/fpsvogel/learn-latin-and-greek#latin) that I've gathered over the years.
+It's very possible to teach yourself Latin. If you want to *speak* Latin, you should find a group. And even if speaking is not your ultimate goal, it's still useful as a way to become more fluent, and hence improve your reading. [Here's a list of communities and other learning resources](https://codeberg.org/fpsvogel/learn-latin-and-greek#latin) that I've gathered over the years.
 
 Have fun!
 

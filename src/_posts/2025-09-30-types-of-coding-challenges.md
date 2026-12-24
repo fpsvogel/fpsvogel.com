@@ -34,7 +34,7 @@ Language-specific examples are mostly for Ruby, JavaScript, and TypeScript, sinc
 
 [LeetCode](https://leetcode.com/), [HackerRank](https://www.hackerrank.com/), and many more that are easy to find by looking up "DSA practice" or similar.
 
-For LeetCode in particular, there are [many guides and problem sets](https://codeberg.org/fpsvogel/learn-cs/tree/494afa1a48cbef6da34b74f2975f6cf1eea06100#leetcode) to help you learn different types of problems.
+For LeetCode in particular, there are [many guides and problem sets](https://codeberg.org/fpsvogel/learn-cs/src/494afa1a48cbef6da34b74f2975f6cf1eea06100#leetcode) to help you learn different types of problems.
 
 ### Holiday competitions
 
@@ -107,7 +107,7 @@ For example:
 
 Some good beginner guides on Reddit: [1](https://www.reddit.com/r/csMajors/comments/z4qjzx/a_guide_to_competitive_programming/), [2](https://www.reddit.com/r/Btechtards/comments/1dv6ttx/competitive_programming_resources_that_i_found/), [2.1](https://www.reddit.com/r/Btechtards/comments/1dwnioy/competitive_programming_resources_and_advice_part/)
 
-See also: [learning resources on data structures and algorithms](https://codeberg.org/fpsvogel/learn-cs/tree/494afa1a48cbef6da34b74f2975f6cf1eea06100#data-structures-and-algorithms).
+See also: [learning resources on data structures and algorithms](https://codeberg.org/fpsvogel/learn-cs/src/494afa1a48cbef6da34b74f2975f6cf1eea06100#data-structures-and-algorithms).
 
 ### Code golf
 
@@ -160,7 +160,7 @@ Not as popular as they once were, but still may be worth checking out.
 In the lists above, I've intentionally omitted a few categories:
 
 - Challenges and competitions in adjacent fields like security, data, and math.
-- Game programming (e.g. [several frameworks in Ruby](https://codeberg.org/fpsvogel/learn-ruby/tree/4523be6ebcfb9c8d57a4918baf1bf234abd91778#beyond-web-development)) and audio/visual creative coding (e.g. [Sonic Pi](https://sonic-pi.net/) in Ruby) because they are more open-ended than anything above.
+- Game programming (e.g. [several frameworks in Ruby](https://codeberg.org/fpsvogel/learn-ruby/src/4523be6ebcfb9c8d57a4918baf1bf234abd91778#beyond-web-development)) and audio/visual creative coding (e.g. [Sonic Pi](https://sonic-pi.net/) in Ruby) because they are more open-ended than anything above.
 
 ## Are coding challenges worthwhile?
 

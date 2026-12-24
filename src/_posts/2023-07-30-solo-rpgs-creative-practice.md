@@ -35,7 +35,7 @@ As it turns out, **yes** and **yes** and **probably not**!
 
 ***UPDATE, September 2023:** This post used to include a list of RPGs and tools to explore, but over time the list just kept growing, so I've moved it into a GitHub repo:*
 
-*<https://github.com/fpsvogel/solo-ttrpgs>*
+*<https://codeberg.org/fpsvogel/solo-ttrpgs>*
 
 ## Did it work? We shall see…
 

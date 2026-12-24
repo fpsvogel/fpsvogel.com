@@ -88,7 +88,7 @@ I didn't feel the need for an extra tool, thanks to the extensive keyboard setti
 
 ## Shell
 
-[Fish](https://fishshell.com) with [lots of aliases](https://github.com/fpsvogel/fish-config/blob/main/alias), mostly for Git.
+[Fish](https://fishshell.com) with [lots of aliases](https://codeberg.org/fpsvogel/fish-config/src/main/alias), mostly for Git.
 
 Also:
 

@@ -43,7 +43,7 @@ items
   .max_by(10, &:last)
 ```
 
-After each of these queries, in order to get the data ready to pass into the charts, a few lines of data manipulation are needed (which you can see [here in the code for my site's reading list builder](https://github.com/fpsvogel/blog-2021/blob/main/plugins/builders/load_reading_list.rb#L72)). But the real work of parsing and analyzing the reading log has already been done by the Reading gem.
+After each of these queries, in order to get the data ready to pass into the charts, a few lines of data manipulation are needed (which you can see [here in the code for my site's reading list builder](https://codeberg.org/fpsvogel/fpsvogel.com/src/commit/9867d2bdeb99be35cd2f2590e40598cbe7ec53d0/plugins/builders/load_reading_list.rb#L86-L148)). But the real work of parsing and analyzing the reading log has already been done by the Reading gem.
 
 So that's the new feature. It's more thoroughly documented [in the gem's README](https://codeberg.org/fpsvogel/reading#get-statistics-on-your-reading).
 
